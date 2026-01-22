@@ -1,2 +1,121 @@
-# ml-portfolio
-Practical Data Science and Machine Learning projects with an emphasis on modeling, evaluation, and ML engineering best practices.
+# Machine Learning & Data Science Portfolio
+
+## Overview
+This repository contains a curated collection of end-to-end Data Science and Machine Learning projects.
+The focus is on solving real-world problems using clean, reproducible, and well-documented ML workflows,
+with an emphasis on modeling, evaluation, and ML engineering fundamentals.
+
+The projects are designed to reflect industry-relevant practices rather than academic or competition-style solutions.
+
+---
+
+## About Me
+I am a Systems Engineering student with a strong interest in Machine Learning, Data Science, and Artificial Intelligence.
+My long-term goal is to work as a Machine Learning Engineer, focusing on building reliable, scalable, and well-evaluated ML systems.
+
+---
+
+## Technical Stack
+
+### Programming & Software Foundations
+- **Python** (data structures, OOP, modular code, scripting)
+- **Git & GitHub** (version control, project structuring, reproducibility)
+- **Linux / CLI** (basic workflow and environment management)
+
+---
+
+### Data Analysis & Processing
+- **NumPy** (numerical computing, vectorization)
+- **Pandas** (data cleaning, feature engineering, aggregation)
+- **Data validation and preprocessing** (missing values, outliers, leakage prevention)
+
+---
+
+### Data Visualization & EDA
+- **Matplotlib**
+- **Seaborn**
+- Exploratory analysis, distribution analysis, correlation analysis
+- Business-oriented insights from data
+
+---
+
+### Machine Learning
+- **scikit-learn**
+  - Supervised learning (classification, regression)
+  - Unsupervised learning (clustering)
+  - Model selection and hyperparameter tuning
+  - Cross-validation and proper evaluation
+- **Tree-based models** (Random Forest, Gradient Boosting, XGBoost)
+- **Regularization techniques**
+- **Model evaluation & metrics**
+  - ROC-AUC, Precision/Recall, F1
+  - Regression metrics (MAE, RMSE)
+- **Model interpretability**
+  - Feature importance
+  - Coefficients analysis
+
+---
+
+### Natural Language Processing (NLP)
+- **Text preprocessing** (tokenization, normalization, stopwords)
+- **TF-IDF and bag-of-words models**
+- **spaCy** (linguistic preprocessing, pipelines)
+- **Classical ML models for NLP**
+- **Pretrained transformer models**
+  - Usage and fine-tuning at a high level
+  - Understanding embeddings and inference pipelines
+
+---
+
+### Deep Learning
+- Neural network fundamentals
+- Supervised deep learning models
+- Model training, validation, and regularization
+- Frameworks: PyTorch / TensorFlow (basic to intermediate usage)
+
+---
+
+### Time Series (where applicable)
+- Temporal train/validation splits
+- Baseline forecasting models
+- Classical approaches (ARIMA / Prophet)
+- Time-aware evaluation metrics
+
+---
+
+### Recommender Systems
+- Content-based recommendation systems
+- Similarity-based methods
+- Offline evaluation (ranking-based metrics)
+
+---
+
+### ML Engineering & Reproducibility
+- **scikit-learn Pipelines**
+- Feature engineering pipelines
+- Configuration-driven experiments
+- **Model serialization**
+- Reproducible experiments
+- Separation of training, evaluation, and inference code
+
+---
+
+### Deployment & Serving (Selected Projects)
+- **FastAPI** for model inference APIs
+- Basic **Docker** usage for packaging ML services
+- Local deployment and testing
+
+
+
+---
+
+## Repository Structure
+```text
+projects/
+├── 01-exploratory-data-analysis
+├── 02-classification
+├── 03-regression
+├── 04-time-series
+├── 05-nlp
+├── 06-recommender-systems
+├── 07-ml-engineering
