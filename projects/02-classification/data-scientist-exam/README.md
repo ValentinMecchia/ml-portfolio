@@ -46,6 +46,9 @@ The selected model achieves stable and consistent performance across validation 
 The analysis highlights trade-offs between model simplicity and predictive performance,
 as well as the impact of feature selection on classification results.
 
+The final selected model is a Random Forest Classifier, achieving a 66.48% better ROC AUC score than the baseline.
+The model achieves a recall of 0.83, compared to approximately 0.60 for the baseline model.
+
 ---
 
 ## Notebook

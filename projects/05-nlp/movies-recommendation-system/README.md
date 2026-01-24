@@ -60,7 +60,7 @@ The combined system handles both short and long-form queries effectively.
 ---
 
 ## Notebook
-- Online version: [Notebook](https://colab.research.google.com/drive/1z-RS61dQZK_glyItRgmrprIE_Iv1RDeC)
+- Online version: [Notebook](https://colab.research.google.com/drive/1BUJcHIt3gtcOd2GeazrOxJmiFYehA29D)
 
 ---
 

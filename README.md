@@ -75,14 +75,6 @@ My long-term goal is to work as a Machine Learning Engineer, focusing on buildin
 
 ---
 
-### Time Series (where applicable)
-- Temporal train/validation splits
-- Baseline forecasting models
-- Classical approaches (ARIMA / Prophet)
-- Time-aware evaluation metrics
-
----
-
 ### Recommender Systems
 - Content-based recommendation systems
 - Similarity-based methods
@@ -105,7 +97,37 @@ My long-term goal is to work as a Machine Learning Engineer, focusing on buildin
 - Basic **Docker** usage for packaging ML services
 - Local deployment and testing
 
+---
 
+## How to Run (Quick Start)
+Most projects are provided as notebooks (often compatible with Google Colab).
+If a project requires an external dataset source (e.g., Kaggle), the README of the project will specify it.
+
+Recommended local setup:
+1. Create and activate a Python environment (venv/conda).
+2. Install dependencies (if/when `requirements.txt` is provided).
+3. Open the notebook in JupyterLab/VSCode.
+
+---
+
+## Projects Index
+> Links go directly to each project folder.
+
+### Exploratory Data Analysis
+- [Customer Data – Exploratory Data Analysis](projects/01-exploratory-data-analysis/data-analysis-exam)
+
+### Classification
+- [Customer Churn Prediction for a Telecom Company](projects/02-classification/customer-churn-prediction)
+- [High Traffic Detection – Classification Task](projects/02-classification/data-scientist-exam)
+
+### Regression
+- [House Prices Prediction](projects/03-regression/house-prices)
+
+### Clustering / Unsupervised Learning
+- [NBA Player Archetype Analysis – Clustering Task](projects/04-clustering/NBA-players-clustering)
+
+### Natural Language Processing
+- [Movie Recommendation System – Hybrid NLP Approach](projects/05-nlp/movies-recommendation-system)
 
 ---
 
@@ -115,7 +137,6 @@ projects/
 ├── 01-exploratory-data-analysis
 ├── 02-classification
 ├── 03-regression
-├── 04-time-series
+├── 04-clustering
 ├── 05-nlp
-├── 06-recommender-systems
-├── 07-ml-engineering
+```

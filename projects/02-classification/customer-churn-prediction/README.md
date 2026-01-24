@@ -23,7 +23,6 @@ The project follows a structured classification workflow:
 - Exploratory analysis and feature understanding
 - Baseline model (logistic regression & k-nearest neighbors)
 - Tree-based, boosting & ensemble models for non-linear relationships
-- 
 - Cross-validation and hyperparameter tuning
 
 ---
@@ -42,6 +41,9 @@ Metric selection reflects the asymmetric cost of false positives vs false negati
 The final model shows a clear improvement over the baseline in terms of ROC-AUC and recall for the churn class.
 
 Feature importance analysis highlights contract-related variables as key churn drivers.
+
+The final selected model is a Random Forest Classifier, achieving a ROC-AUC score of 0.932.
+The model shows strong predictive power with an F1-score of 0.84 for churned customers and 0.98 for non-churned customers.
 
 ---
 
